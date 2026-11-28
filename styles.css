@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* body {
+    display: flex;
+    justify-content: center;
+} */
+
+header {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    height: 81px;
+}
+
+.conteiner {
+    width: 1440px;
+    background-color: beige;
+
+}
+
+main {
+    background-color: #FF7143;
+    display: flex;
+    justify-content: center;
+}
+
+.headerContent {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 80px;
+    align-items: center;
+}
+
+.headerLeft {
+    display: flex;
+    
+}
