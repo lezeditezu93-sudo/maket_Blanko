@@ -1,6 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+;
+
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 /* body {
@@ -17,7 +21,7 @@ header {
 
 .conteiner {
     width: 1440px;
-    background-color: beige;
+    /* background-color: #000000; */
 
 }
 
@@ -25,16 +29,107 @@ main {
     background-color: #FF7143;
     display: flex;
     justify-content: center;
+    height: 732px;
 }
 
 .headerContent {
     display: flex;
     justify-content: space-between;
     padding: 0px 80px;
+    height: 100%;
     align-items: center;
 }
 
 .headerLeft {
     display: flex;
-    
+    /* justify-content: center; */
+
 }
+
+.headerRight {
+    display: flex;
+
+
+}
+
+.logoPos {
+    height: 36px;
+    width: 112px;
+    padding: 0px 0px 0px 80px;
+}
+
+.btmEmail {
+    width: 151px;
+    height: 32px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 4px;
+    border: none;
+    /* padding: 24px 0px 25px 257px; */
+    margin-left: 65px;
+
+    color: #FFFFFF;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 24px;
+
+}
+
+.btmTemplate {
+    width: 207px;
+    height: 48px;
+    background-color: #FF7143;
+    border-radius: 6px;
+    border: none;
+    /* padding: 16px 80px 0px 0px; */
+
+    color: #000000;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.rightLinks {
+    color: #FFFFFF;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.linksPos {
+    display: flex;
+    align-items: center;
+
+}
+
+.mainTemp {
+    color: #000000;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 72px;
+    line-height: 72px;
+    margin-left: 118px;
+    margin-top: 242px;
+
+}
+
+.underMainTemp {
+    color: #000000;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 27px;
+    margin-left: 103px;
+    margin-top: 27px;
+    /* width: 584px;
+    /* либо так, либо в html br */
+
+}
+
